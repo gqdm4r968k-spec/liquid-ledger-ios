@@ -1,0 +1,16 @@
+{
+  "name": "liquid-ledger-ios",
+  "version": "1.0.0",
+  "private": true,
+  "description": "液态玻璃纯本地离线 iOS 记账本（Capacitor 工程）",
+  "scripts": {
+    "sync": "cap sync ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/ios": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}

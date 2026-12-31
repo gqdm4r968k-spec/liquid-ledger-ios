@@ -1,0 +1,10 @@
+{
+  "appId": "com.local.liquidledger",
+  "appName": "液态记账",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "ios": {
+    "contentInset": "always",
+    "backgroundColor": "#f2f5fa"
+  }
+}
